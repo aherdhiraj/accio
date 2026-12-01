@@ -1,0 +1,2 @@
+22-9-26
+shift , unshift , arr.slice(); , arr.splice(); , arr.indexof(); 
