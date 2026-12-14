@@ -1,13 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>dhiraj</title>
+    <title>Flexbox Align Self</title>
+
+    <style>
+        .team {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            height: 350px;
+            background-color: #E5E7EB;
+            padding: 15px;
+        }
+
+        .member {
+            width: 130px;
+            background-color: #0891B2;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .member:nth-child(2) {
+            align-self: flex-end;
+        }
+
+        .member:nth-child(3) {
+            align-self: center;
+        }
+
+        .member:nth-child(4) {
+            align-self: stretch;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Dhiraj</h1>
+
+    <div class="team">
+        <div class="member">Alex</div>
+        <div class="member">John</div>
+        <div class="member">Sarah</div>
+        <div class="member">David</div>
+    </div>
+
 </body>
 </html>
-
-main branch
