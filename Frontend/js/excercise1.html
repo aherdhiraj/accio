@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Information</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .student {
+      padding: 12px;
+      margin: 8px 0;
+      background: #eee;
+      border-radius: 6px;
+    }
+
+    .highlight {
+      background: lightgreen;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="heading">Student Dashboard</h1>
+
+  <div class="student">Aman</div>
+  <div class="student">Rahul</div>
+  <div class="student">Priya</div>
+  <div class="student">Neha</div>
+
+  <p id="total"></p>
+
+  <script>
+    // Write your JavaScript here
+    let heading=document.querySelector('#heading');
+    let firststudent=document.querySelector('.student')
+    firststudent.style.backgroundColor = "yellow ";
+    let allstudent=document.querySelectorAll('.student');
+    console.log(firststudent , heading , allstudent , "numberOfStudent", allstudent.length , "SecondStudent" , allstudent[1]);
+  </script>
+
+</body>
+</html>

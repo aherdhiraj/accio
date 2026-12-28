@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Variables</title>
+    <style>
+       
+       :root{
+
+        --primary-color :blue;
+        --secondary-color: red;
+        --pg-backg:grey;
+
+    }
+       h1,h2{
+        color:var(--primary-color)
+    }
+       button {
+        color: var(--secondary-color);
+        background-color: var(--primary-color);
+    }
+
+      .product-card {
+    color: var(--secondary-color);
+    }
+      body {
+       background-color: var(--pg-backg);
+    }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>StyleHub</h1>
+        <p>Your everyday style destination.</p>
+    </header>
+
+    <section class="products">
+
+        <div class="product-card">
+            <h2>Classic Sneakers</h2>
+            <p>Comfort meets everyday style.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="product-card">
+            <h2>Urban Backpack</h2>
+            <p>Designed for your daily adventures.</p>
+            <button>Explore</button>
+        </div>
+
+    </section>
+
+</body>
+</html>

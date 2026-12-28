@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Product List</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 30px;
+        }
+
+        .product-list {
+            width: 500px;
+            margin: auto;
+            padding: 0;
+            list-style: none;
+        }
+
+        .product {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+        }
+
+        /* Style the first product */
+        li:first-child{
+            background-color: aqua;
+        }
+
+
+        /* Style every second product */
+        li:nth-child(even){
+            background-color: brown;
+        }
+
+
+        /* Add hover effect */
+        li:hover{
+            background-color: bisque;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Available Products</h1>
+
+    <ul class="product-list">
+
+        <li class="product">Laptop</li>
+        <li class="product">Smartphone</li>
+        <li class="product">Headphones</li>
+        <li class="product">Keyboard</li>
+        <li class="product">Mouse</li>
+        <li class="product">Monitor</li>
+
+    </ul>
+
+</body>
+</html>
